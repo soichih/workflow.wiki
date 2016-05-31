@@ -9,3 +9,19 @@ Used by
 UI
 * https://github.com/soichih/sca-wf-life
 
+Sample products.json
+
+```
+[
+    {
+        "type": "soichih/life/out",
+        "graphs": {
+             "error_distribution": {"filename": "figure1.png", "type": "image/png"},
+             "error_ratio": {"filename": "figure2.png", "type": "image/png"},
+             "fascicles": {"filename": "figure3.png", "type": "image/png"},
+             "heat": {"filename": "figure4.png", "type": "image/png"},
+             "evidence":  {"filename": "figure5.png", "type": "image/png"}
+         }
+    }
+]
+```
